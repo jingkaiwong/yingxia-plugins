@@ -1,20 +1,21 @@
 {
   "apiVersion": 1,
-  "generatedAt": "2026-12-02T02:14:51.877617+00:00",
+  "generatedAt": "2026-12-02T02:40:00+00:00",
   "sourceName": "斗鱼直播插件源",
   "plugins": [
     {
       "pluginId": "douyu",
-      "version": "2.0.33",
+      "version": "2.0.34",
       "platform": "douyu",
       "platformName": "斗鱼",
       "zipURLs": [
-        "https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/douyu-2.0.33.zip?sha256=07f2aa035a51958eda14af82281189f27c8042e922bafd6b2940cada44fc90e5"
+        "https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/douyu-2.0.34.zip?sha256=e62afa89d52fbc1f47bb00fcdde5fba9552f23e3f458d82e4f560ae9935e5400"
       ],
-      "zipURL": "https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/douyu-2.0.33.zip?sha256=07f2aa035a51958eda14af82281189f27c8042e922bafd6b2940cada44fc90e5",
-      "sha256": "07f2aa035a51958eda14af82281189f27c8042e922bafd6b2940cada44fc90e5",
+      "zipURL": "https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/douyu-2.0.34.zip?sha256=e62afa89d52fbc1f47bb00fcdde5fba9552f23e3f458d82e4f560ae9935e5400",
+      "sha256": "e62afa89d52fbc1f47bb00fcdde5fba9552f23e3f458d82e4f560ae9935e5400",
       "platformDescription": "斗鱼直播平台",
       "changelog": [
+        "2.0.34：分类导航改用斗鱼网页端 getLeftNav，按官方一级分区及二级游戏/直播分区构建父子分类；保留旧移动端分类接口作为回退；房间列表继续使用 mixList/2_{cate2Id}，登录状态入口独立保留。",
         "2.0.33：新增独立“登录状态”分类，展示播放授权有效期、最近续期、最近成功取流所用凭据和下次检查；仅本地状态，不增加真实直播间，不改变画质和续期策略。",
         "2.0.32：保留原账号页面布局；成功获取播放地址后输出无敏感信息的续期与取流状态至诊断日志，不修改画质、登录和续期逻辑。",
         "2.0.31：账号状态页提供自动续期状态说明；校验结果返回登录昵称、播放 JWT 到期时间及续期状态，不向画质菜单写入诊断信息。兼容宿主 credential.cookie 与 credentialAvailable 两种校验载荷；新增 getCredentialStatus 别名。",
