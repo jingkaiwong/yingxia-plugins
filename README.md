@@ -16,7 +16,14 @@ https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/source.json
 
 | 平台 | 版本 | 功能 |
 | --- | --- | --- |
-| 斗鱼（Douyu） | 2.0.31 | 映匣登录入口适配、LTP0 自动续期、续期 Cookie 持久化与账号页状态说明 |
+| 斗鱼（Douyu） | 2.0.34 | 斗鱼官方两级分类、映匣登录入口适配、LTP0 自动续期与独立登录状态分类 |
+
+## 斗鱼官方分类
+
+- 分类树直接读取斗鱼网页端 `getLeftNav`：一级分类与二级游戏/直播分区由官方接口动态返回，不在插件内硬编码两三个大类。
+- 当前接口结构为 5 个一级分区、55 个二级分区；具体条目随斗鱼官方调整动态变化。
+- 房间列表按二级分类 ID 请求 `mixList/2_{cate2Id}/{page}`；注意 `getLeftNav` 的一级 ID 不是房间列表 URL 的第一个 ID。
+- 斗鱼「登录状态」作为独立的本地分类追加，不混入官方游戏/直播分类。
 
 ## 登录与自动续期
 
@@ -43,7 +50,7 @@ https://raw.githubusercontent.com/jingkaiwong/yingxia-plugins/main/source.json
 ## 仓库文件
 
 - `source.json`：映匣导入用的插件源索引。
-- `douyu-2.0.31.zip`：当前斗鱼插件安装包。
+- `douyu-2.0.34.zip`：当前斗鱼插件安装包。
 - `README.md`：项目说明。
 
 更新插件时，请同时更新 ZIP、`source.json` 中的下载地址与 SHA256；不要只替换其中一个文件。
